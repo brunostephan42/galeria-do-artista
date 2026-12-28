@@ -34,7 +34,7 @@ button:focus-visible{outline:1px solid var(--tinta);outline-offset:6px}
 #cena{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0;opacity:0;transition:opacity 1.6s ease}
 .pronto #cena{opacity:1}.preso #cena,.sem-cursor,.sem-cursor #cena,body:not(.jogando){cursor:none}.ampliando,.ampliando #cena{cursor:default}
 #capa{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;padding:24px;text-align:center;pointer-events:none}
-#capa h1{font-weight:700;font-size:clamp(36px,calc(5.6*var(--u)),96px);line-height:1.25;color:#fff;opacity:.3;transition:opacity .9s ease;white-space:nowrap}#capa.dissolve h1{opacity:0!important;filter:blur(9px);transition:opacity 2.6s ease,filter 2.8s ease}
+#capa h1{font-weight:700;font-size:clamp(36px,calc(5.6*var(--u)),96px);line-height:1.25;color:#fff;opacity:.3;transition:opacity .9s ease;white-space:nowrap}#capa canvas{position:absolute;opacity:0;pointer-events:none}#capa.dissolve h1{opacity:0!important;transition:opacity 1.5s ease}#capa.dissolve canvas{animation:esvai 2.8s ease-out both}@keyframes esvai{0%{opacity:0}30%{opacity:.42}100%{opacity:0;transform:scale(1.035)}}
 #erro{display:none;font-size:18px;max-width:34em;margin-top:28px}.erro #erro{display:block}
 #anel{position:fixed;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;opacity:0;transition:opacity .6s;pointer-events:none}
 .jogando #anel.viva{opacity:.75}.ampliando #anel{opacity:0!important}
@@ -68,7 +68,7 @@ button:focus-visible{outline:1px solid var(--tinta);outline-offset:6px}
 <div id="capa"><h1>Galeria do Artista</h1><div id="erro" role="alert"></div></div>
 <div id="lupa" role="dialog" aria-label="Obra ampliada"><div class="palco"><div class="quadro"><img alt="" draggable="false"></div></div><button class="fechar">Fechar</button><footer><div class="nome"></div><div class="modos"><button class="antes">Anterior</button><button class="depois">Próxima</button><button class="inteira">Obra inteira</button><button class="real">Tamanho real</button><button class="maxima">Resolução máxima</button></div><div class="res"></div></footer></div>
 <script>if(matchMedia('(pointer:coarse)').matches&&!matchMedia('(pointer:fine)').matches)document.body.classList.add('toque')</script>
-<script>VER="9782d8ff"</script>
-<script src="jogo.js?9782d8ff"></script>
+<script>VER="eb3d2a96"</script>
+<script src="jogo.js?eb3d2a96"></script>
 </body>
 </html>
