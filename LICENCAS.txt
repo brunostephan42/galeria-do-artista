@@ -1,6 +1,7 @@
 Galeria do Artista
 
 As pinturas e as fotografias são obra de D’Anestis; todos os direitos reservados.
+Os trechos e as poesias nas paredes e no céu pertencem aos autores que assinam cada um; saíram dos livros e catálogos do artista.
 O programa usa os componentes de código aberto abaixo.
 
 ============================================================
