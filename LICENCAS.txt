@@ -2,6 +2,7 @@ Galeria do Artista
 
 As pinturas e as fotografias são obra de D’Anestis; todos os direitos reservados.
 Os trechos e as poesias nas paredes e no céu pertencem aos autores que assinam cada um; saíram dos livros e catálogos do artista.
+Os discos da vitrola são gravações livres, obtidas no Internet Archive: Variações Goldberg por Kimiko Ishizaka (Open Goldberg Variations, CC0) e Noturnos de Chopin (Musopen, CC0); os demais vêm da coleção Musopen, marcada como domínio público.
 O programa usa os componentes de código aberto abaixo.
 
 ============================================================
